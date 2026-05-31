@@ -1,0 +1,41 @@
+.service-banner {
+  width: 100%;
+  padding: 16px 0;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.banner-scroll {
+  display: inline-block;
+  animation: scrollBanner 30s linear infinite;
+}
+
+.banner-content {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.banner-item {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--color-white);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.banner-icon {
+  color: var(--color-secondary);
+}
+
+@keyframes scrollBanner {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}

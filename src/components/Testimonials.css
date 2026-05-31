@@ -1,0 +1,132 @@
+.justify-center {
+  justify-content: center;
+}
+
+.testimonials-header {
+  margin-bottom: 48px;
+}
+
+.testimonials-scroll {
+  width: 100%;
+  max-width: 1300px; /* Reduced further to add MORE side border space */
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+  padding: 60px 4%; /* More generous border padding */
+}
+
+.testimonials-track {
+  display: flex;
+  gap: 32px;
+  width: max-content;
+  animation: scroll-left 40s linear infinite;
+  padding: 0 16px;
+}
+
+.testimonials-track:hover {
+  animation-play-state: paused;
+}
+
+@keyframes scroll-left {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(calc(-50% - 16px)); }
+}
+
+/* New Ribbon Card Design */
+.review-card {
+  background-color: #f8f9fa; /* Light grey matching mockup */
+  border-radius: 20px;
+  padding: 80px 30px 40px 30px;
+  position: relative;
+  width: 380px;
+  border: 2px solid var(--color-primary); /* Distinct red border for each card */
+  box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+  margin-top: 20px;
+}
+
+/* Ribbon Tab */
+.ribbon-wrapper {
+  position: absolute;
+  top: 15px;
+  left: -15px;
+  z-index: 5;
+}
+
+.ribbon {
+  background-color: var(--color-primary); /* Red theme */
+  padding: 12px 24px;
+  border-radius: 12px 12px 12px 0;
+  color: white;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  min-width: 180px;
+}
+
+.ribbon-name {
+  font-weight: 700;
+  font-size: 1.05rem;
+  margin-bottom: 4px;
+}
+
+.ribbon-desc {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.ribbon-fold {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 0;
+  height: 0;
+  border-top: 15px solid var(--color-primary-dark); /* Dark red fold */
+  border-left: 15px solid transparent;
+}
+
+/* Avatar Top Right */
+.review-avatar {
+  position: absolute;
+  top: -30px;
+  right: 20px;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 4px solid white;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  overflow: hidden;
+  background-color: white;
+  z-index: 10;
+}
+
+.review-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Card Content with left border */
+.review-content {
+  border-left: 2px solid var(--color-primary); /* Red line */
+  padding-left: 16px;
+  margin-top: 10px;
+}
+
+.stars {
+  font-size: 1.3rem;
+  margin-bottom: 12px;
+  letter-spacing: 2px;
+}
+
+.star.active {
+  color: #fbbc04; /* Yellow star */
+}
+
+.star.inactive {
+  color: #a0a0a0; /* Grey star */
+}
+
+.review-text {
+  font-size: 1rem;
+  color: #4a4a4a;
+  line-height: 1.6;
+  margin: 0;
+}
